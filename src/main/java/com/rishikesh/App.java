@@ -13,6 +13,8 @@ public class App {
 
         File seatFile = new File("seatCount.txt");
         File historyFile = new File("bookingHistory.txt");
+        System.out.println("=== LPU BUS BOOKING SYSTEM STARTED ===");
+
 
         
         try {
